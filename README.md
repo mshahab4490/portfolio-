@@ -2,15 +2,19 @@
 
 Personal portfolio website for **Shahabuddin Bashir Ahmad**, Electrical Technician based in Qatar.
 
-Built from his photo and job application letter (resume).
+Built from his photo and resume (ATS resume).
 
 ## Profile
-- **Role:** Electrical Technician — Traffic Signal & Traffic Technology
-- **Employer:** Traffic Tech Gulf
-- **Experience:** 5 Years 6 Months
-- **Education:** 10th Standard + ITI
-- **Skills:** ATS Panel, ACCOS Panel, Electrical Drawings, Wiring Diagrams
-- **Phone:** +974 30227967
+- **Role:** Electrical Technician — Traffic Systems / Electrical & Electronic Maintenance
+- **Current Employer:** Traffic Tech (Gulf) W.L.L., Qatar — since 14 May 2021
+- **Previous:** Electrical field experience, Dubai, UAE (2016–2018)
+- **Total Experience:** 7.5+ years
+- **Education:** ITI — Electrician Trade (NCVT), ITI Hathua, July 2012; Secondary School (10th), 2010
+- **Skills:** Traffic signal installation & maintenance, ACCOS & ATS panel maintenance, electrical repairing, electronic repairing, fault identification, basic troubleshooting, preventive maintenance, electrical equipment inspection, electrical drawing
+- **Languages:** Hindi, English, Urdu
+- **Nationality:** Indian
+- **Phone (Qatar):** +974 30227967
+- **Phone (India):** +91 62062 74490
 - **Email:** Shahabuddin341054@gmail.com
 
 ## Run locally
@@ -27,4 +31,4 @@ Or deploy `index.html`, `style.css`, `script.js` and `assets/` to any static hos
 | `style.css` | All styling (responsive, print styles) |
 | `script.js` | Menu, animations, counters, contact form |
 | `assets/photo.jpg` | Profile photo |
-| `assets/Shahabuddin_Bashir_Ahmad_Resume.pdf` | Downloadable resume / application letter |
+| `assets/Shahabuddin_Resume_ATS.pdf` | Downloadable resume (ATS format) |

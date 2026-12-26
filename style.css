@@ -199,3 +199,14 @@ h1,h2,h3{font-family:var(--font-head);line-height:1.2}
   .reveal{opacity:1;transform:none}
   body{background:#fff}
 }
+
+/* ===== Skill chips / language tags ===== */
+.chips-wrap{margin-top:46px;text-align:center}
+.chips-title{font-family:var(--font-head);font-size:1.05rem;font-weight:700;color:var(--navy);margin-bottom:18px}
+.chips{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.chip{background:#fff;border:1.5px solid var(--line);color:var(--navy);font-weight:600;font-size:.86rem;padding:9px 18px;border-radius:999px;transition:.25s;box-shadow:0 4px 12px rgba(11,29,58,.05)}
+.chip:hover{border-color:var(--amber);transform:translateY(-3px);box-shadow:0 10px 22px rgba(11,29,58,.1)}
+.section.alt .chip{background:var(--bg)}
+.lang-wrap{margin-top:46px;text-align:center}
+.skill-top h3{font-size:.98rem;line-height:1.3}
+@media(max-width:600px){.skill-top{flex-wrap:wrap}}
